@@ -1,0 +1,8 @@
+.venv/
+.env
+.neuron/
+.DS_Store
+Icon?
+__pycache__/
+UI-UX Brief/
+.claude/

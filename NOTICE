@@ -1,0 +1,10 @@
+Motion
+Licensed under the GNU General Public License v3.0 (see LICENSE).
+
+The engine in engine/ is ComfyUI (https://github.com/comfy-org/comfyui),
+copyright its authors, GPL-3.0. It is included unmodified as a git submodule.
+The node editor served at / is ComfyUI_frontend, installed from PyPI under
+its own licence.
+
+"ComfyUI" and "Higgsfield" belong to their owners. Motion is not affiliated
+with either.

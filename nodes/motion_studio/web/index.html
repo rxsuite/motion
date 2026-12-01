@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motion</title>
+  <link rel="icon" href="/motion/static/logo.svg">
+  <link rel="stylesheet" href="/motion/static/style.css">
+</head>
+<body>
+  <header>
+    <img src="/motion/static/logo.svg" alt="" width="28" height="28">
+    <strong>Motion</strong>
+    <nav>
+      <button data-mode="image" aria-pressed="true">Image</button>
+      <button data-mode="video" aria-pressed="false">Video</button>
+    </nav>
+    <span class="spacer"></span>
+    <a href="/" target="_blank" rel="noopener">Node editor</a>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>Start creating with<br><em>Motion</em></h1>
+      <p>Describe a scene, pick a camera move and a look. It runs on your own machine.</p>
+    </section>
+    <section id="gallery" aria-label="Your generations"></section>
+  </main>
+
+  <form id="composer">
+    <p id="status" role="status"></p>
+    <div class="row">
+      <textarea id="prompt" rows="2" placeholder="Describe the scene you imagine" aria-label="Prompt" required></textarea>
+      <button id="generate" type="submit">Generate</button>
+    </div>
+    <div class="chips">
+      <label>Model <select id="model"></select></label>
+      <label class="video">Text encoder <select id="textEncoder"></select></label>
+      <label class="video">VAE <select id="vae"></select></label>
+      <label>Ratio <select id="ratio"></select></label>
+      <label class="video">Camera <select id="camera"></select></label>
+      <label>Look <select id="style"></select></label>
+      <label class="video">Seconds <input id="seconds" type="number" min="1" max="10" value="5"></label>
+      <label class="image">Count <input id="count" type="number" min="1" max="4" value="1"></label>
+      <label class="video">Start frame <input id="start" type="file" accept="image/*"></label>
+    </div>
+    <details>
+      <summary>Advanced</summary>
+      <div class="chips">
+        <label>Avoid <input id="negative" type="text"></label>
+        <label>Steps <input id="steps" type="number" min="1" max="100" value="20"></label>
+        <label>CFG <input id="cfg" type="number" min="0" max="30" step="0.5" value="7"></label>
+        <label>Seed <input id="seed" type="number" min="0" placeholder="random"></label>
+        <button type="button" id="cancel">Stop current run</button>
+      </div>
+    </details>
+  </form>
+  <script type="module" src="/motion/static/app.js"></script>
+</body>
+</html>
