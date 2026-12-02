@@ -6,3 +6,6 @@ Icon?
 __pycache__/
 UI-UX Brief/
 .claude/
+
+# Private project docs (never publish)
+context.txt
